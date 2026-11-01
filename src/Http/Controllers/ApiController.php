@@ -13,7 +13,7 @@ abstract class ApiController extends BaseController
 
     use AuthorizesRequests, DispatchesJobs, ValidatesRequests, ApiControllerBehavior;
 
-    public function __construct(ApiModelInterface $model, String $resource = null)
+    public function __construct(ApiModelInterface $model, String $resource)
     {
         $this->setApiModel($model);
         $this->setResource($resource);
